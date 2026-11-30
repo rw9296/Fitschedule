@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T21:18:23",
+  "updated": "2026-11-30T07:19:25",
   "timezone": "America/Chicago",
   "days_ahead": 28,
   "source": "dashboard_calendar",
@@ -10,14 +10,6 @@
         {
           "time": "10:00",
           "service": "Body Comp FIT"
-        },
-        {
-          "time": "14:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "14:00",
-          "service": "Aerobic FIT with Lactate"
         },
         {
           "time": "14:00",
@@ -38,10 +30,6 @@
         {
           "time": "14:00",
           "service": "Lactate FIT"
-        },
-        {
-          "time": "14:00",
-          "service": "Muscle FIT"
         },
         {
           "time": "14:30",
