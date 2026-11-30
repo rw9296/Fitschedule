@@ -137,7 +137,7 @@ Checks:
 - `timezone` equals TIMEZONE
 - Every date is today or later and within DAYS_AHEAD + 1 days
 - Every time matches `^\d{2}:\d{2}$` and is between 06:00 and 22:00
-- Total slot count is between 0 and 1500
+- Total slot count is between 0 and 4000
 - No duplicate date + time + service (different services may share a start time)
 - Days and slots are sorted
 

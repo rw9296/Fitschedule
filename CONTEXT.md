@@ -152,6 +152,9 @@ Jacob Soriano share a near-identical blue, and the two first names are spelled d
 
 Newest first. One line each: date, decision, why.
 
+- **2026-11-30:** The slot limit is 4000 (was 1500). Why: the first 42-day sync found 1547 openings
+  and was stopped by the old limit, and January days run about 70–146 each. A fully open day is about
+  140, so 31 weekdays misread as all free (about 4340) would still fail. Revisit if the window changes.
 - **2026-11-30:** The site shows the next **42 days** (rolling, six weeks; was 28). Why: the owner
   asked to include the first week of January. A sync now reads about 30 weekdays, so runs take longer.
 - **2026-11-30:** 2027-01-01 is a closed date (Claude's choice, owner to confirm). Why: Xavier had no

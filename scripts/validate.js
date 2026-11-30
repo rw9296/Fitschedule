@@ -21,7 +21,7 @@ const MAX_AGE_MINUTES = 15;
 const FUTURE_SKEW_MINUTES = 2; // tolerate small clock differences
 const EARLIEST = '06:00';
 const LATEST = '22:00';
-const MAX_SLOTS = 1500;
+const MAX_SLOTS = 4000; // all 31 weekdays misread as free would be about 4,340
 
 const args = process.argv.slice(2);
 const structureOnly = args.includes('--structure-only');
