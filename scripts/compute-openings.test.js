@@ -118,4 +118,14 @@ test('January read in December gets next year', () => {
   assert.ok(s.length > 0 && s[0].date === '2027-01-04');
 });
 
+test('closed dates are skipped', () => {
+  assert.strictEqual(run([day('Jan 1', { Rachel: free() })], '2026-12-30T12:00').length, 0);
+});
+
+test('the window is 42 days', () => {
+  assert.ok(run([day('Jan 8', { Rachel: free() })], '2026-11-30T12:00').length > 0);
+  assert.ok(run([day('Jan 11', { Rachel: free() })], '2026-11-30T12:00').length > 0);
+  assert.strictEqual(run([day('Jan 12', { Rachel: free() })], '2026-11-30T12:00').length, 0);
+});
+
 console.log(`# ${n} tests passed`);

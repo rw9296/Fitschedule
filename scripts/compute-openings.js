@@ -19,7 +19,9 @@
 const fs = require('fs');
 
 const TIMEZONE = 'America/Chicago';
-const DAYS_AHEAD = 28;
+const DAYS_AHEAD = 42;
+// Never offer these dates, even if someone's hours look open in Full Slate. Keep in step with CONTEXT.md.
+const CLOSED_DATES = ['2027-01-01'];
 const STEP = 30; // candidate starts on the hour and half hour
 
 // Full Slate service name (🤘/"Longhorn" prefix removed, lower case) -> machine it uses.
@@ -94,6 +96,8 @@ function computeOpenings(days, nowStr) {
     const dow = new Date(`${date}T12:00:00Z`).getUTCDay();
     if (dow === 0 || dow === 6) { notes.push(`skip ${date}: weekend`); continue; }
     if (dayMs(date) < dayMs(today) || dayMs(date) > lastMs) { notes.push(`skip ${date}: outside today..+${DAYS_AHEAD}`); continue; }
+
+    if (CLOSED_DATES.includes(date)) { notes.push(`skip ${date}: closed (CLOSED_DATES)`); continue; }
 
     const hours = {};
     const busy = {};

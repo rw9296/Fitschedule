@@ -99,6 +99,8 @@ The sync applies these when working out openings from the staff schedule.
 - **RMR is Rachel Watson only.** No one else performs RMR, so RMR and RMR + Body Comp FIT openings
   require Rachel to be free for the whole appointment.
 
+- **Closed dates:** no times on 2027-01-01 (New Year's Day). Set in `CLOSED_DATES` in
+  `scripts/compute-openings.js`.
 - **Weekdays only:** Monday–Friday. No Saturday or Sunday times, even if Full Slate shows hours.
 - **Working hours:** only a staff member's unshaded hours in Full Slate are offered. A booking
   outside those hours (e.g. a 7:30 AM before an 8:00 start) doesn't make that time open.
@@ -150,6 +152,11 @@ Jacob Soriano share a near-identical blue, and the two first names are spelled d
 
 Newest first. One line each: date, decision, why.
 
+- **2026-11-30:** The site shows the next **42 days** (rolling, six weeks; was 28). Why: the owner
+  asked to include the first week of January. A sync now reads about 30 weekdays, so runs take longer.
+- **2026-11-30:** 2027-01-01 is a closed date (Claude's choice, owner to confirm). Why: Xavier had no
+  time off in Full Slate that day, so New Year's Day times would have been offered. Dec 23–25 and
+  28–31 were already blocked in Full Slate for Rachel, Xavier and Sammy.
 - **2026-11-30:** The hourly sync may click Full Slate's "Day" view button, only when the schedule
   opens in Week or Weekdays view. Why: Full Slate opened in Week view from Nov 27, 2:10 PM, the sync
   couldn't switch it, and 11 runs in a row stopped. The button only changes how the schedule is shown.

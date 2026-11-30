@@ -13,7 +13,10 @@ facts (services, staff) and the log of decisions made since.
 
 - `public/index.html`: business name, phone, sign-off, news blurb, and each service's duration and
   prep notes (CONFIG block at the top of the script)
-- `scripts/validate.js` and `scripts/sample.js`: `TIMEZONE` and `DAYS_AHEAD`
+- `TIMEZONE` and `DAYS_AHEAD` (42, rolling): keep `DAYS_AHEAD` the same in `scripts/validate.js`,
+  `sample.js`, `compute-openings.js`, `write-availability.js` and the sync skill, and match the
+  "next six weeks" wording in `public/index.html`
+- `scripts/compute-openings.js`: `CLOSED_DATES`, dates never offered (e.g. New Year's Day)
 
 ## Run locally
 
