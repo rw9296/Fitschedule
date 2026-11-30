@@ -150,6 +150,10 @@ Jacob Soriano share a near-identical blue, and the two first names are spelled d
 
 Newest first. One line each: date, decision, why.
 
+- **2026-11-30:** The hourly sync may click Full Slate's "Day" view button, only when the schedule
+  opens in Week or Weekdays view. Why: Full Slate opened in Week view from Nov 27, 2:10 PM, the sync
+  couldn't switch it, and 11 runs in a row stopped. The button only changes how the schedule is shown.
+
 - **2026-11-23:** The Pages workflow is split into a **build** job (validate, package) and a
   **deploy** job. Why: with both in one job, every push-triggered deploy from 2:19 to 3:19 PM failed
   with 'No artifacts named "github-pages"' (the package wasn't registered yet), while hand-started

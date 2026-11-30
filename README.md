@@ -103,6 +103,8 @@ Each run: open Claude Code in the folder (`cd ~/fitschedule && claude`) and say 
   `scripts/compute-openings.js` (the rules from `CONTEXT.md`, as code), builds the file with
   `scripts/write-availability.js`, validates it, and commits and pushes only
   `public/availability.json`.
+- **View:** the sync needs Day view. If Full Slate opens in Week or Weekdays view, the sync clicks
+  "Day" itself. That's a display setting only; Full Slate stays read only.
 - **Failures:** if validation fails or the slot count drops more than 60%, nothing is committed
   and a note goes to `logs/` (not committed).
 - **Tabs:** every run, including a failed one, closes its own Chrome tab group when it ends. If

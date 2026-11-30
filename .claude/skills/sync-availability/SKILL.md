@@ -103,7 +103,12 @@ From the 2026-11-11 discovery run. Plain page text is NOT enough: `get_page_text
 nothing, and appointment text never names the staff member (staff are only columns headed by
 initials). So read the page structure with the read-only script `read-day.js` in this folder.
 
-- **View:** Day view (the "Day" button). It shows every staff member as a column for one day.
+- **View:** Day view. It shows every staff member as a column for one day. Full Slate remembers
+  the last view used, so it may open in Week or Weekdays view. If it does, take a screenshot, click
+  the "Day" button (beside "Week" and "Weekdays", above the grid) once, wait 2 seconds, and take
+  another screenshot to confirm "Day" is selected and the heading is a single date. If that date
+  isn't today, click "Today". If it still isn't Day view, log it and end. Don't click "Day" if it's
+  already selected.
   Leave the sidebar staff checkboxes alone: they change the owner's saved view.
 - **Read a day:** paste the full contents of `.claude/skills/sync-availability/read-day.js` into
   Claude in Chrome's `javascript_tool`. It only reads the page. It returns:
