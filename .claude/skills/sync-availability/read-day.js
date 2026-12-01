@@ -1,6 +1,6 @@
 // READ ONLY. Paste into Claude in Chrome's javascript_tool while Full Slate's schedule is in
 // Day view. It only reads the page: it never clicks, types or changes anything.
-// Returns the shown day's working hours and busy blocks for Rachel, Xavier and Sammy.
+// Returns the shown day's working hours and busy blocks for Rachel, Xavier, Sammy and Brittney.
 //
 // Staff are found two ways and must agree: the column under their header initials, and the
 // entry's color class. Anything unexpected goes in `problems`; if that's not empty, don't use the
@@ -11,6 +11,7 @@
     Rachel: { initials: 'r', full: 'Rachel Watson', color: 'da70d6' },
     Xavier: { initials: 'x', full: 'Xavier Cantu', color: '5644ac' },
     Sammy: { initials: 's', full: 'Sammy Reyes', color: '69ab2b' },
+    Brittney: { initials: 'bf', full: 'Brittney Fernandez', color: 'e08b1e' },
   };
   const problems = [];
   const pad = (n) => String(n).padStart(2, '0');
@@ -114,13 +115,13 @@
     };
   }
 
-  // Entries sitting in one of the three columns but with a different color: staff mismatch.
+  // Entries sitting in one of these columns but with a different color: staff mismatch.
   // (Shaded off-hours blocks are .glut-schedule-entry too, so skip .glut-unavailable.)
   for (const e of document.querySelectorAll('.glut-schedule-entry:not(.glut-unavailable)')) {
     const r = e.getBoundingClientRect();
     for (const [name, s] of Object.entries(STAFF)) {
       if (inCol(r, name) && !e.className.includes(`schedule-${s.color}`)) {
-        problems.push(`entry in ${name}'s column has another color (${(e.className.match(/schedule-\w+/) || [''])[0]})`);
+        problems.push(`entry in ${name}'s column has another color (${(e.className.match(/schedule-[0-9a-f]{6}/) || [''])[0]})`);
       }
     }
   }

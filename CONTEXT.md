@@ -99,7 +99,7 @@ The sync applies these when working out openings from the staff schedule.
 - **RMR is Rachel Watson only.** No one else performs RMR, so RMR and RMR + Body Comp FIT openings
   require Rachel to be free for the whole appointment.
 
-- **Closed dates:** no times on 2027-01-01 (New Year's Day). Set in `CLOSED_DATES` in
+- **Closed dates:** no times on 2026-12-25 (Christmas Day) or 2027-01-01 (New Year's Day). Set in `CLOSED_DATES` in
   `scripts/compute-openings.js`.
 - **Weekdays only:** Monday–Friday. No Saturday or Sunday times, even if Full Slate shows hours.
 - **Working hours:** only a staff member's unshaded hours in Full Slate are offered. A booking
@@ -118,14 +118,14 @@ The sync applies these when working out openings from the staff schedule.
   Body Comp. Up to two DXA appointments may run at once, including starting at the same time:
   the scan is 8–12 minutes, so one client talks with staff for 7–10 minutes while the other is
   scanned (and clients often arrive 5–10 minutes early or late anyway). Never three at once: if
-  two of Rachel, Xavier and Sammy already have a DXA appointment overlapping a time, the third
+  two of Rachel, Xavier, Sammy and Brittney already have a DXA appointment overlapping a time, the third
   can't be offered one then.
-- **Only Rachel, Xavier and Sammy use either machine.** Other staff never block the equipment.
+- **Only Rachel, Xavier, Sammy and Brittney (DXA only) use either machine.** Other staff never block the equipment.
 
 ## Staff
 
-**Only Rachel Watson, Xavier Cantu and Sammy Reyes are booked through this site.** Openings are
-worked out for these three only. The other seven don't use the metabolic cart or the DXA scanner,
+**Only Rachel Watson, Xavier Cantu, Sammy Reyes and Brittney Fernandez are booked through this
+site.** Openings are worked out for these four only. The other six don't use the metabolic cart or the DXA scanner,
 so the sync ignores their appointments entirely.
 
 Names exactly as they appear in Full Slate's Staff list, with their calendar color (from a
@@ -142,7 +142,7 @@ to be filled in.
 | Lidia Gutierrez | gray | Not booked by text | |
 | Sammy Reyes | green | Everything except RMR (all single services and combinations) | Takes over the aerobic part of a combo after Rachel's DXA |
 | Ellen Tally | red / salmon | Not booked by text | |
-| Brittney Fernandez | orange | Not booked by text | Spelled "Brittney", unlike Brittany Crim |
+| Brittney Fernandez | orange | Body Comp FIT only (no combinations, not the DXA part of a split) | Usually Fridays 7:15–10:00 AM. Offered only in that window, and only when Full Slate also shows Brittney working and free. Starts are on the hour and half hour, so 7:30–9:00. Spelled "Brittney", unlike Brittany Crim |
 | Jacob Soriano | blue | Not booked by text | Same-looking blue as Brittany Crim |
 
 Reading tip for the sync: identify staff by name in the page text, not by color. Brittany Crim and
@@ -152,6 +152,12 @@ Jacob Soriano share a near-identical blue, and the two first names are spelled d
 
 Newest first. One line each: date, decision, why.
 
+- **2026-12-01:** Brittney Fernandez is offered for Body Comp FIT only, Fridays 7:15–10:00 (`ONLY` in
+  `compute-openings.js`). Why: owner's rule. The window is fixed in code because Full Slate also shows
+  open hours for Brittney on other days. Full Slate can still shorten it (time off, bookings).
+  Brittney's DXA bookings count toward the two-at-once limit.
+- **2026-12-01:** 2026-12-25 is a closed date (Claude's choice, owner to confirm). Why: it's a Friday
+  and Brittney had no time off in Full Slate, so Christmas Day times would have been offered.
 - **2026-11-30:** The slot limit is 4000 (was 1500). Why: the first 42-day sync found 1547 openings
   and was stopped by the old limit, and January days run about 70–146 each. A fully open day is about
   140, so 31 weekdays misread as all free (about 4340) would still fail. Revisit if the window changes.

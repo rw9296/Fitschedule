@@ -1,6 +1,6 @@
 ---
 name: sync-availability
-description: Read the Full Slate staff schedule in Chrome, work out open times for Rachel, Xavier and Sammy, and update public/availability.json, validate, commit and push. Read only against Full Slate.
+description: Read the Full Slate staff schedule in Chrome, work out open times for Rachel, Xavier, Sammy and Brittney, and update public/availability.json, validate, commit and push. Read only against Full Slate.
 ---
 
 # Sync availability from Full Slate
@@ -18,7 +18,8 @@ Full Slate is READ ONLY. You are reading a calendar, not using it.
 - DAYS_AHEAD: 42 · TIMEZONE: America/Chicago
 - Full Slate service names all start with 🤘. Ignore it when matching names, and
   never put it in availability.json.
-- Only Rachel Watson, Xavier Cantu and Sammy Reyes are booked by text, and only they use the
+- Only Rachel Watson, Xavier Cantu, Sammy Reyes and Brittney Fernandez (Body Comp FIT only,
+  Fridays 7:15–10:00; the calculator applies this) are booked by text, and only they use the
   metabolic cart and DXA scanner. Read only their appointments; ignore all other staff entirely.
 - Business rules: read CONTEXT.md first. Its Services, Staff, Booking rules and Equipment sections
   say how long each service is, who can perform it, allowed start times, and shared equipment.
@@ -38,9 +39,9 @@ Goal: learn how the staff schedule reads as text, so sync runs can read it the s
 2. Open SCHEDULE_URL. Read it with get_page_text / read_page first; screenshot only if the text
    is empty or clearly incomplete. Only read. Never click Save, toggle settings or submit anything.
 3. Work out and note:
-   - Which views exist (day, week, by staff) and which one shows Rachel, Xavier and Sammy most
+   - Which views exist (day, week, by staff) and which one shows Rachel, Xavier, Sammy and Brittney most
      completely as text.
-   - How to show only those three staff, if there is a staff filter (read-only view controls only).
+   - How to show only those four staff, if there is a staff filter (read-only view controls only).
    - How each staff member's working hours appear (shaded vs unshaded, "off" blocks, time off).
    - What a booked appointment looks like in the text: staff name, start, end, service name.
    - The exact Full Slate spelling of every service in SERVICES_TO_SHOW that appears.
@@ -57,8 +58,8 @@ Goal: learn how the staff schedule reads as text, so sync runs can read it the s
 1. Use Claude in Chrome. Open a NEW tab for SCHEDULE_URL. Do not reuse or disturb the owner's
    existing tabs. Note the tab ID: from here on, every way this run ends goes through
    **Finish** below, including failures and "log it and end".
-2. For each **weekday (Mon–Fri)** from today through today + DAYS_AHEAD, read Rachel's, Xavier's
-   and Sammy's working hours and busy blocks with `read-day.js`, as described in "Reading the
+2. For each **weekday (Mon–Fri)** from today through today + DAYS_AHEAD, read Rachel's, Xavier's,
+   Sammy's and Brittney's working hours and busy blocks with `read-day.js`, as described in "Reading the
    schedule" below. Check each result's `date` is the day you expected (if the arrow click
    missed, the date repeats: find the arrow again and retry). Append each result, exactly as
    returned, as one line to a scratch file outside the repo: `$TMPDIR/fitsync-days.jsonl`
@@ -116,7 +117,7 @@ initials). So read the page structure with the read-only script `read-day.js` in
   { date: "Nov 11",
     staff: { Rachel: { hours: "08:00-17:00", busy: ["07:30-08:30 Longhorn Body Comp FIT",
                                                     "11:00-12:30 (personal)", ...] },
-             Xavier: {...}, Sammy: {...} },
+             Xavier: {...}, Sammy: {...}, Brittney: {...} },
     problems: [] }
   ```
   `hours` is unshaded (working) time, comma-separated if split; `""` means off all day.
@@ -127,14 +128,14 @@ initials). So read the page structure with the read-only script `read-day.js` in
 - **Wait for each day to load** (about 2 seconds) after moving before running the script.
 - **Move between days:** the right arrow just after the date heading (e.g. "Nov 11") goes forward
   one day. The URL doesn't change. Today + 42 should be reachable (Jan 8, 39 days out, was on 2026-11-30). "Today" goes back to today.
-- **How the script finds staff:** the column under the header (initials `r`/`x`/`s` in a narrow
+- **How the script finds staff:** the column under the header (initials `r`/`x`/`s`/`bf` in a narrow
   window, full names like "Rachel Watson" in a wide one; either works) and each entry's color class (`schedule-da70d6` Rachel, `schedule-5644ac` Xavier,
-  `schedule-69ab2b` Sammy). The two must agree, or it reports a problem. If staff are added,
+  `schedule-69ab2b` Sammy, `schedule-e08b1e` Brittney). The two must agree, or it reports a problem. If staff are added,
   renamed or recolored in Full Slate, update `STAFF` at the top of the script (a human change,
   not the hourly task).
 - **Service text:** 🤘 shows as the word "Longhorn" (e.g. "Longhorn Body Comp FIT"). Several
   services in one booking are comma-separated. Match them with CONTEXT.md's table.
-- **Ignore** everything outside the three columns, the cookie banner, and the help chat popup.
+- **Ignore** everything outside the four columns, the cookie banner, and the help chat popup.
   Skip Saturdays and Sundays entirely (click past them without reading): the site offers
   weekdays only, even though Rachel's column has some weekend hours, and `npm run validate`
   rejects weekend dates.

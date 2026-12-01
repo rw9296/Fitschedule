@@ -21,7 +21,7 @@ const fs = require('fs');
 const TIMEZONE = 'America/Chicago';
 const DAYS_AHEAD = 42;
 // Never offer these dates, even if someone's hours look open in Full Slate. Keep in step with CONTEXT.md.
-const CLOSED_DATES = ['2027-01-01'];
+const CLOSED_DATES = ['2026-12-25', '2027-01-01'];
 const STEP = 30; // candidate starts on the hour and half hour
 
 // Full Slate service name (🤘/"Longhorn" prefix removed, lower case) -> machine it uses.
@@ -47,8 +47,12 @@ const EQUIP = {
 // Bone Density FIT is never listed (clients text any 30-minute time).
 const RXS = ['Rachel', 'Xavier', 'Sammy'];
 const XS = ['Xavier', 'Sammy'];
+const ALL = [...RXS, 'Brittney']; // everyone read-day.js must return
+// Staff offered only on one weekday (0 = Sunday) and between these minutes, whatever wider hours
+// Full Slate shows. Their Full Slate hours and bookings still apply inside the window.
+const ONLY = { Brittney: { dow: 5, from: 435, to: 600 } }; // Fridays 7:15-10:00
 const SERVICES = [
-  { name: 'Body Comp FIT', len: 60, parts: [[0, 60, 'dxa']], staff: RXS },
+  { name: 'Body Comp FIT', len: 60, parts: [[0, 60, 'dxa']], staff: ALL },
   { name: 'Aerobic FIT', len: 90, parts: [[0, 90, 'cart']], staff: XS },
   { name: 'Aerobic FIT with Lactate', len: 120, parts: [[0, 120, 'cart']], staff: XS },
   { name: 'Lactate FIT', len: 60, parts: [[0, 60, 'cart']], staff: XS },
@@ -105,6 +109,11 @@ function computeOpenings(days, nowStr) {
     const cart = [];
     for (const [who, s] of Object.entries(d.staff || {})) {
       hours[who] = s.hours ? s.hours.split(', ').map((r) => r.split('-').map(toMin)) : [];
+      const only = ONLY[who];
+      if (only) {
+        hours[who] = dow !== only.dow ? [] : hours[who]
+          .map(([x, y]) => [Math.max(x, only.from), Math.min(y, only.to)]).filter(([x, y]) => x < y);
+      }
       busy[who] = [];
       for (const b of s.busy || []) {
         const m = /^(\d\d:\d\d)-(\d\d:\d\d) (.*)$/.exec(b);
@@ -124,8 +133,8 @@ function computeOpenings(days, nowStr) {
         if (useCart) cart.push([a, z]);
       }
     }
-    for (const who of RXS) if (!hours[who]) { notes.push(`skip ${date}: no reading for ${who}`); }
-    if (RXS.some((w) => !hours[w])) continue;
+    for (const who of ALL) if (!hours[who]) { notes.push(`skip ${date}: no reading for ${who}`); }
+    if (ALL.some((w) => !hours[w])) continue;
 
     const overlaps = (a, z, list) => list.filter(([x, y]) => x < z && a < y).length;
     const working = (who, a, z) => hours[who].some(([x, y]) => x <= a && z <= y);

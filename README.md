@@ -17,6 +17,7 @@ facts (services, staff) and the log of decisions made since.
   `sample.js`, `compute-openings.js`, `write-availability.js` and the sync skill, and match the
   "next six weeks" wording in `public/index.html`
 - `scripts/compute-openings.js`: `CLOSED_DATES`, dates never offered (e.g. New Year's Day)
+- `scripts/compute-openings.js`: `ONLY`, staff offered only on one weekday and time window (Brittney)
 
 ## Run locally
 
@@ -92,7 +93,7 @@ Also install the Claude in Chrome extension in that Chrome and sign in.
 Each run: open Claude Code in the folder (`cd ~/fitschedule && claude`) and say `/sync-availability`.
 
 - **Source:** only the logged-in staff schedule (`app.fullslate.com/schedule`), read through
-  Claude in Chrome. There is no public booking page. The sync reads Rachel's, Xavier's and Sammy's
+  Claude in Chrome. There is no public booking page. The sync reads Rachel's, Xavier's, Sammy's and Brittney's
   working hours and appointments and works out openings from the rules in `CONTEXT.md`.
   Weekdays only: `npm run validate` rejects Saturday and Sunday dates.
 - **First run (discovery):** while `READING_NOTES` in

@@ -7,7 +7,7 @@ const { computeOpenings } = require('./compute-openings');
 const NOW = '2026-11-15T20:00'; // Sunday evening, so Mon Nov 16 is fully in the future
 const free = (h = '08:00-17:00') => ({ hours: h, busy: [] });
 const off = () => ({ hours: '', busy: [] });
-const day = (date, staff) => ({ date, staff: { Rachel: off(), Xavier: off(), Sammy: off(), ...staff }, problems: [] });
+const day = (date, staff) => ({ date, staff: { Rachel: off(), Xavier: off(), Sammy: off(), Brittney: off(), ...staff }, problems: [] });
 const run = (days, now = NOW) => computeOpenings(days, now).slots;
 const has = (slots, date, time, service) => slots.some((s) => s.date === date && s.time === time && s.service === service);
 const times = (slots, service) => slots.filter((s) => s.service === service).map((s) => s.time);
@@ -107,10 +107,13 @@ test('days with reading problems are skipped', () => {
   assert.strictEqual(run([d]).length, 0);
 });
 
-test('a day missing one of the three staff is skipped', () => {
+test('a day missing any of the four staff is skipped', () => {
   const d = day('Nov 16', { Rachel: free() });
   delete d.staff.Sammy;
   assert.strictEqual(run([d]).length, 0);
+  const e = day('Nov 16', { Rachel: free() });
+  delete e.staff.Brittney;
+  assert.strictEqual(run([e]).length, 0);
 });
 
 test('January read in December gets next year', () => {
@@ -120,6 +123,35 @@ test('January read in December gets next year', () => {
 
 test('closed dates are skipped', () => {
   assert.strictEqual(run([day('Jan 1', { Rachel: free() })], '2026-12-30T12:00').length, 0);
+  assert.strictEqual(run([day('Dec 25', { Brittney: free('06:00-10:00') })], '2026-12-01T12:00').length, 0);
+});
+
+test('Brittney: Body Comp FIT only, Fridays 7:15-10:00 only', () => {
+  const fri = run([day('Nov 20', { Brittney: free('06:00-17:00') })]);
+  assert.deepStrictEqual(fri.map((s) => `${s.time} ${s.service}`),
+    ['07:30 Body Comp FIT', '08:00 Body Comp FIT', '08:30 Body Comp FIT', '09:00 Body Comp FIT']);
+  for (const d of ['Nov 16', 'Nov 17', 'Nov 18', 'Nov 19']) {
+    assert.strictEqual(run([day(d, { Brittney: free('06:00-17:00') })]).length, 0);
+  }
+});
+
+test('Brittney: Full Slate hours, bookings and the DXA limit still apply', () => {
+  const s = run([day('Nov 20', { Brittney: { hours: '08:00-10:00', busy: ['09:00-10:00 (personal)'] } })]);
+  assert.deepStrictEqual(times(s, 'Body Comp FIT'), ['08:00']);
+  assert.strictEqual(run([day('Nov 20', { Brittney: off() })]).length, 0);
+  const dxa = (h) => ({ hours: '', busy: [`${h} Longhorn Body Comp FIT`] });
+  const full = run([day('Nov 20', { Rachel: dxa('07:30-08:30'), Xavier: dxa('07:30-08:30'), Brittney: free('06:00-10:00') })]);
+  assert.deepStrictEqual(times(full, 'Body Comp FIT'), ['08:30', '09:00']);
+  const own = run([day('Nov 20', {
+    Rachel: free(), Xavier: dxa('08:00-09:00'),
+    Brittney: { hours: '06:00-10:00', busy: ['08:00-09:00 Longhorn Body Comp FIT'] },
+  })]);
+  assert.ok(!has(own, '2026-11-20', '08:00', 'Body Comp FIT'), "Brittney's booking counts toward the DXA limit");
+});
+
+test('Brittney never counts for split combinations', () => {
+  const s = run([day('Nov 20', { Brittney: free('06:00-10:00'), Xavier: { hours: '08:00-17:00', busy: ['08:00-08:30 (personal)'] } })]);
+  assert.ok(!has(s, '2026-11-20', '08:00', 'Body Comp + Aerobic FIT'));
 });
 
 test('the window is 42 days', () => {
