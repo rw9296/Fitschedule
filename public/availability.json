@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:25:52",
+  "updated": "2026-12-01T13:25:23",
   "timezone": "America/Chicago",
   "days_ahead": 42,
   "source": "dashboard_calendar",
@@ -242,6 +242,10 @@
       "date": "2026-12-03",
       "slots": [
         {
+          "time": "10:30",
+          "service": "Body Comp FIT"
+        },
+        {
           "time": "13:30",
           "service": "Aerobic FIT"
         },
@@ -296,10 +300,6 @@
       "slots": [
         {
           "time": "07:30",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "07:30",
           "service": "Lactate FIT"
         },
         {
@@ -337,18 +337,6 @@
         },
         {
           "time": "09:30",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "10:00",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "10:30",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "11:00",
           "service": "Body Comp FIT"
         },
         {
