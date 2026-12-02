@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T19:23:24",
+  "updated": "2026-12-01T20:23:03",
   "timezone": "America/Chicago",
   "days_ahead": 42,
   "source": "dashboard_calendar",
@@ -219,7 +219,27 @@
       "slots": [
         {
           "time": "07:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "07:30",
           "service": "Lactate FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Muscle FIT"
         },
         {
           "time": "14:00",
