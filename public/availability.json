@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:27:32",
+  "updated": "2026-12-03T13:22:32",
   "timezone": "America/Chicago",
   "days_ahead": 42,
   "source": "dashboard_calendar",
@@ -2870,15 +2870,7 @@
         },
         {
           "time": "07:30",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "07:30",
           "service": "RMR"
-        },
-        {
-          "time": "07:30",
-          "service": "RMR + Body Comp FIT"
         },
         {
           "time": "08:00",
@@ -2897,32 +2889,12 @@
           "service": "Lactate FIT"
         },
         {
-          "time": "08:00",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "08:00",
-          "service": "RMR"
-        },
-        {
-          "time": "08:00",
-          "service": "RMR + Body Comp FIT"
-        },
-        {
           "time": "08:30",
           "service": "Body Comp FIT"
         },
         {
           "time": "08:30",
           "service": "Lactate FIT"
-        },
-        {
-          "time": "09:00",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "09:30",
-          "service": "Body Comp FIT"
         },
         {
           "time": "10:30",
