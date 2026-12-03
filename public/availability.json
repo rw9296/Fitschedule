@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:02:17",
+  "updated": "2026-12-03T09:23:07",
   "timezone": "America/Chicago",
   "days_ahead": 42,
   "source": "dashboard_calendar",
@@ -142,10 +142,6 @@
         },
         {
           "time": "14:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "14:30",
           "service": "Body Comp + Lactate FIT"
         },
         {
@@ -157,24 +153,8 @@
           "service": "Lactate FIT"
         },
         {
-          "time": "14:30",
-          "service": "Muscle FIT"
-        },
-        {
           "time": "15:00",
           "service": "Aerobic FIT"
-        },
-        {
-          "time": "15:00",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "15:00",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "15:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
         },
         {
           "time": "15:00",
@@ -189,43 +169,11 @@
           "service": "Lactate FIT"
         },
         {
-          "time": "15:00",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "15:30",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "15:30",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "15:30",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "15:30",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
           "time": "15:30",
           "service": "Body Comp FIT"
         },
         {
           "time": "15:30",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "16:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "16:00",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "16:30",
           "service": "Lactate FIT"
         }
       ]
