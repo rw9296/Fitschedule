@@ -152,6 +152,10 @@ Jacob Soriano share a near-identical blue, and the two first names are spelled d
 
 Newest first. One line each: date, decision, why.
 
+- **2026-12-04:** Other staff's DXA appointments (e.g. Ellen's GetFIT Post DXA, Jenna's Body Comp
+  FIT) stay ignored and don't count toward the two-DXA-at-once limit. Why: owner's choice. Accepted
+  risk: the site may now and then offer a third DXA at the same time.
+
 - **2026-12-01:** Brittney Fernandez is offered for Body Comp FIT only, Fridays 7:15–10:00 (`ONLY` in
   `compute-openings.js`). Why: owner's rule. The window is fixed in code because Full Slate also shows
   open hours for Brittney on other days. Full Slate can still shorten it (time off, bookings).
