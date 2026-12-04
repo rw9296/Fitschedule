@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:23:20",
+  "updated": "2026-12-04T09:39:45",
   "timezone": "America/Chicago",
   "days_ahead": 42,
   "source": "dashboard_calendar",
@@ -7,10 +7,6 @@
     {
       "date": "2026-12-04",
       "slots": [
-        {
-          "time": "09:30",
-          "service": "Body Comp FIT"
-        },
         {
           "time": "14:00",
           "service": "Body Comp FIT"
