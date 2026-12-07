@@ -34,7 +34,7 @@ npm start           # http://localhost:3000
 | `npm start` | Serves `public/` locally for preview |
 | `npm run validate` | Checks `public/availability.json`. Must pass before any commit of that file |
 | `npm run sample` | Writes fake data with `updated` set to now (America/Chicago) |
-| `npm run sample -- --hours-ago 3` | Same, but 3 hours old, to see the stale banner |
+| `npm run sample -- --hours-ago 4` | Same, but 4 hours old, to see the stale banner |
 | `npm run sample -- --empty` | No slots, to see the empty state |
 | `npm test` | Tests the openings calculator's rules (cart, DXA limit, staff, RMR window, weekends…) |
 | `npm run openings -- days.jsonl` | Works out openings from `read-day.js` results (one per line) |
@@ -64,7 +64,7 @@ sync, so an older sample file fails until you run `npm run sample` again.
    uploads a second copy of the site, and the deploy then fails with `Multiple artifacts named
    "github-pages"`. Start a fresh run instead: **Actions > Deploy to GitHub Pages > Run workflow**
    (branch `main`), or `gh workflow run "Deploy to GitHub Pages" -R rw9296/Fitschedule --ref main`.
-   Or just wait: the next hourly sync's push publishes again.
+   Or just wait: the next scheduled sync's push publishes again.
 
 **Link preview:** sharing the link shows `public/og.png` with the title and description from the
 Open Graph tags in `public/index.html`. If you change the image, keep it 1200×630 and give it a new
@@ -73,6 +73,12 @@ Sharing Debugger can refresh theirs.
 
 The fonts (Barlow Condensed, Source Sans 3) are self-hosted in `public/fonts/` under the SIL Open
 Font License, so the page makes no requests to other sites.
+
+## Scheduled sync
+
+The task **FIT: sync open times** runs on the owner's Mac every two hours: 7, 9 and 11 AM, then 1, 3,
+5, 7 and 9 PM (a few minutes past), every day, on Sonnet 5.5. The site shows its "may be out of date"
+banner when data is more than 3 hours old, including overnight.
 
 ## Run the sync by hand (Phase 2)
 

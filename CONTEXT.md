@@ -152,6 +152,9 @@ Jacob Soriano share a near-identical blue, and the two first names are spelled d
 
 Newest first. One line each: date, decision, why.
 
+- **2026-12-07:** The sync runs every two hours (7 AM–9 PM, 8 a day; was hourly) on Sonnet 5.5, and the
+  stale banner waits 3 hours (was 2). Why: hourly Opus runs used up the weekly limit; a 2-hour banner
+  would flash between runs. "Hourly task" elsewhere in these docs means this scheduled sync.
 - **2026-12-04:** Other staff's DXA appointments (e.g. Ellen's GetFIT Post DXA, Jenna's Body Comp
   FIT) stay ignored and don't count toward the two-DXA-at-once limit. Why: owner's choice. Accepted
   risk: the site may now and then offer a third DXA at the same time.
