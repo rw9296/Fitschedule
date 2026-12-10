@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:21:15",
+  "updated": "2026-12-10T11:21:19",
   "timezone": "America/Chicago",
   "days_ahead": 42,
   "source": "dashboard_calendar",
@@ -1480,23 +1480,11 @@
         },
         {
           "time": "10:30",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "10:30",
           "service": "Muscle FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Body Comp FIT"
         },
         {
           "time": "11:30",
           "service": "Body Comp FIT"
-        },
-        {
-          "time": "11:30",
-          "service": "Muscle FIT"
         },
         {
           "time": "12:00",
