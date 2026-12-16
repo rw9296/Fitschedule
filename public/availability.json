@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T13:21:55",
+  "updated": "2026-12-15T18:09:06",
   "timezone": "America/Chicago",
   "days_ahead": 42,
   "source": "dashboard_calendar",
@@ -23,19 +23,6 @@
         {
           "time": "12:00",
           "service": "Body Comp FIT"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "slots": [
-        {
-          "time": "09:00",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "09:00",
-          "service": "Lactate FIT"
         }
       ]
     },
