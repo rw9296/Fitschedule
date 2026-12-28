@@ -103,7 +103,7 @@ Content, top to bottom:
 
 1. BUSINESS_NAME as the heading, one line of what to do: "Tap a time to text me and claim it"
 2. "Last updated 2:00 PM, Sat Nov 8" rendered from `updated`
-3. Stale banner, shown only when `updated` is more than 3 hours old: "This list may be out of date.
+3. Stale banner, shown only when `updated` is more than 5 hours old: "This list may be out of date.
    Text to confirm before planning around a time."
 4. Slots grouped by day. Day header like "Monday, Nov 10". Each slot is a large tappable button
    showing "10:00 AM" and the service name if present
@@ -170,7 +170,7 @@ Config lives at the top of PLAN.md under "Fill these in".
   "Deploy to GitHub Pages" workflow succeeds and the site serves at the Pages URL
 - Open the Pages URL on an iPhone and an Android if available. Tap a slot. Confirm Messages opens
   with the right number and body
-- Hand-edit `updated` to 4 hours ago, push, confirm the stale banner appears
+- Hand-edit `updated` to 6 hours ago, push, confirm the stale banner appears
 - `npm run validate` passes on the sample, and fails when you break a date
 
 Stop here and get the owner to look at it on her phone. Design tweaks happen now, not after the

@@ -152,6 +152,10 @@ Jacob Soriano share a near-identical blue, and the two first names are spelled d
 
 Newest first. One line each: date, decision, why.
 
+- **2026-12-28:** The sync runs 4 times a day (Texas 7 AM, 11 AM, 3 PM, 7 PM; was every two hours) and
+  the stale banner waits 5 hours (was 3). Why: the owner won't be checking Full Slate as often and wants
+  to save usage. The Mac's time zone is Shanghai while traveling, so the cron is `7 1,5,9,21 * * *` to
+  hit those Texas times; change it back to `7 7,11,15,19 * * *` on Central time.
 - **2026-12-07:** The sync runs every two hours (7 AM–9 PM, 8 a day; was hourly) on Sonnet 5.5, and the
   stale banner waits 3 hours (was 2). Why: hourly Opus runs used up the weekly limit; a 2-hour banner
   would flash between runs. "Hourly task" elsewhere in these docs means this scheduled sync.

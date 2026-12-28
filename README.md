@@ -76,9 +76,13 @@ Font License, so the page makes no requests to other sites.
 
 ## Scheduled sync
 
-The task **FIT: sync open times** runs on the owner's Mac every two hours: 7, 9 and 11 AM, then 1, 3,
-5, 7 and 9 PM (a few minutes past), every day, on Sonnet 5.5. The site shows its "may be out of date"
-banner when data is more than 3 hours old, including overnight.
+The task **FIT: sync open times** runs on the owner's Mac four times a day, a few minutes past
+7 AM, 11 AM, 3 PM and 7 PM Texas time, every day, on Sonnet 5.5. The site shows its "may be out of
+date" banner when data is more than 5 hours old, including overnight.
+
+The schedule runs on the Mac's own clock. While the Mac is on Shanghai time (from 2026-12-28) the
+cron is `7 1,5,9,21 * * *`. **When the Mac is back on Central time, change it to `7 7,11,15,19 * * *`.**
+The Mac must be awake with Chrome open and signed in to the Claude extension at those times.
 
 ## Run the sync by hand (Phase 2)
 
