@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:14:49",
+  "updated": "2026-12-28T19:19:51",
   "timezone": "America/Chicago",
   "days_ahead": 42,
   "source": "dashboard_calendar",
@@ -7,18 +7,6 @@
     {
       "date": "2027-01-04",
       "slots": [
-        {
-          "time": "13:30",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "13:30",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "14:00",
-          "service": "Body Comp FIT"
-        },
         {
           "time": "14:00",
           "service": "Muscle FIT"
@@ -399,10 +387,6 @@
       "slots": [
         {
           "time": "08:00",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "10:00",
           "service": "Body Comp FIT"
         },
         {
