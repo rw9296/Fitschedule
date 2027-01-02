@@ -95,7 +95,9 @@
   .filters { display: grid; gap: 14px; }
   .filters .chips { display: flex; flex-wrap: wrap; gap: 8px; }
   .filters .group-label { font-family: var(--display); font-weight: 600; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
-  .filters button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+  .filters button[aria-pressed="true"], .svc-info button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+  .svc-info .people { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; }
+  .svc-info .people .group-label { flex-basis: 100%; margin: 0; font-family: var(--display); font-weight: 600; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 
   .svc-info { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; }
   .svc-info h2 { font-family: var(--display); font-weight: 700; font-size: 26px; text-transform: uppercase; margin: 0; line-height: 1.05; }
@@ -295,10 +297,14 @@
   // ---- state ----
   var allDays = [];
   var filter = 'all';
+  // Body Comp FIT has a one-person and a two-person version. They are separate services in the
+  // data, but one tab on the page with a 1 / 2 people switch.
+  var ONE = 'Body Comp FIT', TWO = 'Body Comp FIT (2 people)';
+  function tabOf(name) { return norm(name) === norm(TWO) ? ONE : name; }
 
   function servicesInData() {
     var seen = {}, out = [];
-    SERVICES.forEach(function (s) { seen[norm(s.name)] = true; out.push(s.name); });
+    SERVICES.forEach(function (s) { seen[norm(s.name)] = true; if (norm(s.name) !== norm(TWO)) out.push(s.name); });
     allDays.forEach(function (d) {
       d.slots.forEach(function (s) {
         if (s.service && !seen[norm(s.service)]) { seen[norm(s.service)] = true; out.push(s.service); }
@@ -316,7 +322,7 @@
       var b = el('button', null, n === 'all' ? 'All' : label(n));
       b.type = 'button';
       b.setAttribute('data-id', n);
-      b.setAttribute('aria-pressed', String(n === filter));
+      b.setAttribute('aria-pressed', String(n === tabOf(filter)));
       return b;
     };
     var row = el('div', 'chips');
@@ -342,8 +348,20 @@
     box.textContent = '';
     if (filter === 'all') { box.hidden = true; return; }
     var info = serviceInfo(filter) || { name: filter };
-    box.appendChild(el('h2', null, label(info.name)));
+    box.appendChild(el('h2', null, label(tabOf(info.name))));
     if (info.dur) box.appendChild(el('span', 'dur', info.dur));
+    if (tabOf(filter) === ONE) {
+      var ppl = el('div', 'people');
+      ppl.appendChild(el('span', 'group-label', 'How many people?'));
+      [[ONE, '1 person'], [TWO, '2 people']].forEach(function (o) {
+        var pb = el('button', null, o[1]);
+        pb.type = 'button';
+        pb.setAttribute('data-people', o[0]);
+        pb.setAttribute('aria-pressed', String(norm(filter) === norm(o[0])));
+        ppl.appendChild(pb);
+      });
+      box.appendChild(ppl);
+    }
     if (info.prep) box.appendChild(el('p', null, info.prep));
     if (!count) {
       box.appendChild(el('p', null, info.note || 'No open times listed for this right now.'));
@@ -402,6 +420,15 @@
     filter = b.getAttribute('data-id');
     $('filters').querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
     renderList();
+  });
+
+  $('svc-info').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-people]');
+    if (!b) return;
+    filter = b.getAttribute('data-people');
+    renderList();
+    var again = $('svc-info').querySelector('button[aria-pressed="true"]');
+    if (again) again.focus();
   });
 
   fetch('availability.json?t=' + Date.now(), { cache: 'no-store' })

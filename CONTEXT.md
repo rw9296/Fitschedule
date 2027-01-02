@@ -159,8 +159,9 @@ Newest first. One line each: date, decision, why.
   hit those Texas times; change it back to `7 7,11,15,19 * * *` on Central time.
 - **2027-01-02:** Added "Body Comp FIT (2 people)": 90 minutes, one staff member (Rachel, Xavier, Sammy
   or Brittney), one DXA slot for the whole 90 minutes, listed at every half hour where Body Comp FIT
-  would fit for 90 minutes. Why: owner wants two people to be able to book one appointment. It shows
-  as its own tab after Body Comp FIT. Full Slate bookings for it use the existing "Body Comp FIT"
+  would fit for 90 minutes. Why: owner wants two people to be able to book one appointment. On the site it is not a separate tab: the Body Comp FIT tab has a
+  "How many people? 1 person / 2 people" switch (owner's request, to keep the Single list tidy);
+  in the data and in the All view it is still its own service. Full Slate bookings for it use the existing "Body Comp FIT"
   name (owner confirmed), so EQUIP needs no change: the booking's real 90-minute range blocks the
   staff member and counts as one DXA.
 - **2026-12-07:** The sync runs every two hours (7 AM–9 PM, 8 a day; was hourly) on Sonnet 5.5, and the
