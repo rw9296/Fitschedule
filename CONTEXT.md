@@ -30,7 +30,7 @@ Names as shown on the site. Confirm Full Slate's exact spelling during the disco
 | Body Comp + Lactate FIT | 90 min | Combination, not a Full Slate service. DXA first. Same prep as Lactate FIT. |
 | Aerobic FIT | 90 min | VO₂ max test. No eating or caffeine 4 hours before. No vigorous exercise the day before. |
 | Body Comp FIT | 60 min | DXA scan. No eating or exercise 3 hours before. |
-| Body Comp FIT (2 people) | 90 min | Two people scanned back to back in one appointment, one staff member. Not a Full Slate service (yet). Same prep as Body Comp FIT. |
+| Body Comp FIT (2 people) | 90 min | Two people scanned back to back in one appointment, one staff member. In Full Slate it is booked as a normal "Body Comp FIT" (or "Longhorn Body Comp FIT") that runs 90 minutes. Same prep as Body Comp FIT. |
 | Bone Density FIT | 30 min | Can be added to a Total Body DXA for 5 extra minutes. No set slots; clients text any 30-minute time. |
 | Muscle FIT | 2½ hours | No vigorous exercise the day before. |
 | Aerobic FIT with Lactate | 2 hours | No vigorous exercise for 24 hours before. No food or caffeine 4 hours before. Wear or bring exercise clothes. |
@@ -160,8 +160,9 @@ Newest first. One line each: date, decision, why.
 - **2027-01-02:** Added "Body Comp FIT (2 people)": 90 minutes, one staff member (Rachel, Xavier, Sammy
   or Brittney), one DXA slot for the whole 90 minutes, listed at every half hour where Body Comp FIT
   would fit for 90 minutes. Why: owner wants two people to be able to book one appointment. It shows
-  as its own tab after Body Comp FIT. Assumption to confirm: Full Slate bookings for it (name not yet
-  known) are unknown names until added to EQUIP, which blocks both machines (safe).
+  as its own tab after Body Comp FIT. Full Slate bookings for it use the existing "Body Comp FIT"
+  name (owner confirmed), so EQUIP needs no change: the booking's real 90-minute range blocks the
+  staff member and counts as one DXA.
 - **2026-12-07:** The sync runs every two hours (7 AM–9 PM, 8 a day; was hourly) on Sonnet 5.5, and the
   stale banner waits 3 hours (was 2). Why: hourly Opus runs used up the weekly limit; a 2-hour banner
   would flash between runs. "Hourly task" elsewhere in these docs means this scheduled sync.
