@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T19:19:51",
+  "updated": "2027-01-02T11:41:04",
   "timezone": "America/Chicago",
   "days_ahead": 42,
   "source": "dashboard_calendar",
@@ -8,28 +8,8 @@
       "date": "2027-01-04",
       "slots": [
         {
-          "time": "14:00",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "14:30",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "14:30",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "15:00",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "15:30",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
-          "time": "15:30",
-          "service": "Body Comp FIT"
+          "time": "10:30",
+          "service": "Lactate FIT"
         },
         {
           "time": "16:00",
@@ -45,244 +25,16 @@
       "date": "2027-01-05",
       "slots": [
         {
-          "time": "10:30",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "10:30",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "10:30",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "10:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "10:30",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
-          "time": "10:30",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "10:30",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "10:30",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "11:00",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "11:00",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
           "time": "11:00",
           "service": "Body Comp FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "11:30",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "11:30",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "11:30",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "11:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "11:30",
-          "service": "Body Comp + Lactate FIT"
         },
         {
           "time": "11:30",
           "service": "Body Comp FIT"
         },
         {
-          "time": "11:30",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "11:30",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "12:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "12:00",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "12:00",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "12:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "12:00",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
-          "time": "12:00",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "12:00",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "12:00",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "12:30",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "12:30",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "12:30",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "12:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "12:30",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
-          "time": "12:30",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "12:30",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "12:30",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "13:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "13:00",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "13:00",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "13:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "13:00",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
-          "time": "13:00",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "13:00",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "13:00",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "13:30",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "13:30",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "13:30",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "13:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "13:30",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
           "time": "13:30",
           "service": "Body Comp FIT"
-        },
-        {
-          "time": "13:30",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "13:30",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "14:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "14:00",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "14:00",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "14:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
         },
         {
           "time": "14:00",
@@ -293,92 +45,16 @@
           "service": "Body Comp FIT"
         },
         {
-          "time": "14:00",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "14:00",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "14:30",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "14:30",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "14:30",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "14:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "14:30",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
           "time": "14:30",
           "service": "Body Comp FIT"
         },
         {
           "time": "14:30",
           "service": "Lactate FIT"
-        },
-        {
-          "time": "14:30",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "15:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "15:00",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "15:00",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "15:00",
-          "service": "Body Comp + Lactate FIT"
         },
         {
           "time": "15:00",
           "service": "Body Comp FIT"
-        },
-        {
-          "time": "15:00",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "15:30",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "15:30",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
-          "time": "15:30",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "15:30",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "16:00",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "16:00",
-          "service": "Lactate FIT"
         }
       ]
     },
@@ -386,43 +62,15 @@
       "date": "2027-01-06",
       "slots": [
         {
-          "time": "08:00",
-          "service": "Body Comp FIT"
-        },
-        {
           "time": "13:30",
           "service": "Body Comp FIT"
-        },
-        {
-          "time": "13:30",
-          "service": "Muscle FIT"
         },
         {
           "time": "14:00",
           "service": "Body Comp FIT"
         },
         {
-          "time": "14:00",
-          "service": "Muscle FIT"
-        },
-        {
           "time": "14:30",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "14:30",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "15:00",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "15:30",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "16:00",
           "service": "Body Comp FIT"
         }
       ]
@@ -431,108 +79,12 @@
       "date": "2027-01-07",
       "slots": [
         {
-          "time": "08:00",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "08:00",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "08:00",
-          "service": "RMR"
-        },
-        {
-          "time": "08:00",
-          "service": "RMR + Body Comp FIT"
-        },
-        {
-          "time": "08:30",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "08:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "08:30",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
-          "time": "08:30",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "08:30",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "08:30",
-          "service": "RMR"
-        },
-        {
-          "time": "08:30",
-          "service": "RMR + Body Comp FIT"
-        },
-        {
-          "time": "09:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "09:00",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "09:00",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "09:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "09:00",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
           "time": "09:00",
           "service": "Body Comp FIT"
         },
         {
           "time": "09:00",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "09:00",
           "service": "Muscle FIT"
-        },
-        {
-          "time": "09:00",
-          "service": "RMR"
-        },
-        {
-          "time": "09:00",
-          "service": "RMR + Body Comp FIT"
-        },
-        {
-          "time": "09:30",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "09:30",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "09:30",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "09:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "09:30",
-          "service": "Body Comp + Lactate FIT"
         },
         {
           "time": "09:30",
@@ -540,19 +92,7 @@
         },
         {
           "time": "09:30",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "09:30",
           "service": "Muscle FIT"
-        },
-        {
-          "time": "10:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "10:00",
-          "service": "Aerobic FIT with Lactate"
         },
         {
           "time": "10:00",
@@ -569,10 +109,6 @@
         {
           "time": "10:00",
           "service": "Body Comp FIT"
-        },
-        {
-          "time": "10:00",
-          "service": "Lactate FIT"
         },
         {
           "time": "10:00",
@@ -740,60 +276,8 @@
       "date": "2027-01-08",
       "slots": [
         {
-          "time": "09:00",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "09:30",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "10:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "10:00",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "10:00",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "10:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "10:00",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
-          "time": "10:00",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "10:00",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "10:00",
-          "service": "Muscle FIT"
-        },
-        {
           "time": "10:30",
           "service": "Aerobic FIT"
-        },
-        {
-          "time": "10:30",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "10:30",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "10:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
         },
         {
           "time": "10:30",
@@ -808,55 +292,11 @@
           "service": "Lactate FIT"
         },
         {
-          "time": "10:30",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "11:00",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
           "time": "11:00",
           "service": "Body Comp FIT"
         },
         {
           "time": "11:00",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "11:30",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "11:30",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
-          "time": "11:30",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "11:30",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "12:00",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "12:00",
           "service": "Lactate FIT"
         },
         {
@@ -1909,55 +1349,11 @@
       "slots": [
         {
           "time": "07:30",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "07:30",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "07:30",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "07:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "07:30",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
-          "time": "07:30",
           "service": "Body Comp FIT"
         },
         {
           "time": "07:30",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "07:30",
           "service": "Muscle FIT"
-        },
-        {
-          "time": "08:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "08:00",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "08:00",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "08:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "08:00",
-          "service": "Body Comp + Lactate FIT"
         },
         {
           "time": "08:00",
@@ -1965,39 +1361,7 @@
         },
         {
           "time": "08:00",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "08:00",
           "service": "Muscle FIT"
-        },
-        {
-          "time": "08:00",
-          "service": "RMR"
-        },
-        {
-          "time": "08:00",
-          "service": "RMR + Body Comp FIT"
-        },
-        {
-          "time": "08:30",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "08:30",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "08:30",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "08:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "08:30",
-          "service": "Body Comp + Lactate FIT"
         },
         {
           "time": "08:30",
@@ -2005,27 +1369,7 @@
         },
         {
           "time": "08:30",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "08:30",
           "service": "Muscle FIT"
-        },
-        {
-          "time": "08:30",
-          "service": "RMR"
-        },
-        {
-          "time": "08:30",
-          "service": "RMR + Body Comp FIT"
-        },
-        {
-          "time": "09:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "09:00",
-          "service": "Aerobic FIT with Lactate"
         },
         {
           "time": "09:00",
@@ -2045,19 +1389,7 @@
         },
         {
           "time": "09:00",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "09:00",
           "service": "Muscle FIT"
-        },
-        {
-          "time": "09:00",
-          "service": "RMR"
-        },
-        {
-          "time": "09:00",
-          "service": "RMR + Body Comp FIT"
         },
         {
           "time": "09:30",
@@ -2169,10 +1501,6 @@
         },
         {
           "time": "11:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "11:00",
           "service": "Body Comp + Lactate FIT"
         },
         {
@@ -2184,10 +1512,6 @@
           "service": "Lactate FIT"
         },
         {
-          "time": "11:00",
-          "service": "Muscle FIT"
-        },
-        {
           "time": "11:30",
           "service": "Aerobic FIT"
         },
@@ -2198,10 +1522,6 @@
         {
           "time": "11:30",
           "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "11:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
         },
         {
           "time": "11:30",
@@ -2216,24 +1536,8 @@
           "service": "Lactate FIT"
         },
         {
-          "time": "11:30",
-          "service": "Muscle FIT"
-        },
-        {
           "time": "12:00",
           "service": "Aerobic FIT"
-        },
-        {
-          "time": "12:00",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "12:00",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "12:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
         },
         {
           "time": "12:00",
@@ -2246,30 +1550,6 @@
         {
           "time": "12:00",
           "service": "Lactate FIT"
-        },
-        {
-          "time": "12:00",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "12:30",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "12:30",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "12:30",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "12:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "12:30",
-          "service": "Body Comp + Lactate FIT"
         },
         {
           "time": "12:30",
@@ -2285,131 +1565,15 @@
         },
         {
           "time": "13:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "13:00",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "13:00",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "13:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "13:00",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
-          "time": "13:00",
           "service": "Body Comp FIT"
-        },
-        {
-          "time": "13:00",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "13:00",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "13:30",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "13:30",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "13:30",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "13:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "13:30",
-          "service": "Body Comp + Lactate FIT"
         },
         {
           "time": "13:30",
           "service": "Body Comp FIT"
         },
         {
-          "time": "13:30",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "13:30",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "14:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "14:00",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "14:00",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "14:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "14:00",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
           "time": "14:00",
           "service": "Body Comp FIT"
-        },
-        {
-          "time": "14:00",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "14:00",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "14:30",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "14:30",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "14:30",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "14:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "14:30",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
-          "time": "14:30",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "14:30",
-          "service": "Lactate FIT"
-        },
-        {
-          "time": "14:30",
-          "service": "Muscle FIT"
         },
         {
           "time": "15:00",
@@ -2823,10 +1987,6 @@
         },
         {
           "time": "10:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "10:00",
           "service": "Body Comp + Lactate FIT"
         },
         {
@@ -2836,10 +1996,6 @@
         {
           "time": "10:00",
           "service": "Lactate FIT"
-        },
-        {
-          "time": "10:00",
-          "service": "Muscle FIT"
         },
         {
           "time": "10:30",
@@ -2847,18 +2003,6 @@
         },
         {
           "time": "10:30",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "10:30",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "10:30",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "10:30",
           "service": "Body Comp + Lactate FIT"
         },
         {
@@ -2870,40 +2014,12 @@
           "service": "Lactate FIT"
         },
         {
-          "time": "10:30",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Aerobic FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Aerobic FIT with Lactate"
-        },
-        {
-          "time": "11:00",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "11:00",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
           "time": "11:00",
           "service": "Body Comp FIT"
         },
         {
           "time": "11:00",
           "service": "Lactate FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Muscle FIT"
         },
         {
           "time": "11:30",
@@ -4357,10 +3473,6 @@
           "service": "RMR"
         },
         {
-          "time": "09:00",
-          "service": "RMR + Body Comp FIT"
-        },
-        {
           "time": "09:30",
           "service": "Aerobic FIT"
         },
@@ -4481,10 +3593,6 @@
           "service": "Lactate FIT"
         },
         {
-          "time": "11:00",
-          "service": "Muscle FIT"
-        },
-        {
           "time": "11:30",
           "service": "Aerobic FIT"
         },
@@ -4501,20 +3609,12 @@
           "service": "Lactate FIT"
         },
         {
-          "time": "11:30",
-          "service": "Muscle FIT"
-        },
-        {
           "time": "12:00",
           "service": "Body Comp FIT"
         },
         {
           "time": "12:00",
           "service": "Lactate FIT"
-        },
-        {
-          "time": "12:00",
-          "service": "Muscle FIT"
         },
         {
           "time": "12:30",
@@ -6602,48 +5702,12 @@
           "service": "Lactate FIT"
         },
         {
-          "time": "09:30",
-          "service": "Muscle FIT"
-        },
-        {
           "time": "10:00",
           "service": "Body Comp FIT"
         },
         {
           "time": "10:00",
           "service": "Lactate FIT"
-        },
-        {
-          "time": "10:00",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "10:30",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "10:30",
-          "service": "Muscle FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
-        },
-        {
-          "time": "11:00",
-          "service": "Body Comp + Lactate FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Body Comp FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Muscle FIT"
         },
         {
           "time": "11:30",
@@ -9023,10 +8087,6 @@
           "service": "RMR"
         },
         {
-          "time": "09:00",
-          "service": "RMR + Body Comp FIT"
-        },
-        {
           "time": "09:30",
           "service": "Aerobic FIT"
         },
@@ -9133,10 +8193,6 @@
         {
           "time": "11:00",
           "service": "Body Comp + Aerobic FIT"
-        },
-        {
-          "time": "11:00",
-          "service": "Body Comp + Aerobic FIT with Lactate"
         },
         {
           "time": "11:00",
@@ -10523,6 +9579,2150 @@
         {
           "time": "16:30",
           "service": "Lactate FIT"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-09",
+      "slots": [
+        {
+          "time": "07:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "RMR"
+        },
+        {
+          "time": "07:30",
+          "service": "RMR + Body Comp FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "RMR"
+        },
+        {
+          "time": "08:00",
+          "service": "RMR + Body Comp FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "RMR"
+        },
+        {
+          "time": "08:30",
+          "service": "RMR + Body Comp FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "RMR"
+        },
+        {
+          "time": "09:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "11:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "14:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "14:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "14:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "14:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "15:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "15:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "15:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "15:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "15:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "16:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "16:00",
+          "service": "Lactate FIT"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-10",
+      "slots": [
+        {
+          "time": "07:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "RMR"
+        },
+        {
+          "time": "08:00",
+          "service": "RMR + Body Comp FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "RMR"
+        },
+        {
+          "time": "08:30",
+          "service": "RMR + Body Comp FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "RMR"
+        },
+        {
+          "time": "09:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "11:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "11:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "14:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "14:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "14:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "14:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "15:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "15:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "15:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "15:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "15:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "16:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "16:00",
+          "service": "Lactate FIT"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "slots": [
+        {
+          "time": "07:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "11:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "14:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "14:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "14:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "14:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "15:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "15:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "15:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "15:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "15:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "16:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "16:00",
+          "service": "Lactate FIT"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-12",
+      "slots": [
+        {
+          "time": "07:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "07:30",
+          "service": "RMR"
+        },
+        {
+          "time": "07:30",
+          "service": "RMR + Body Comp FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "08:00",
+          "service": "RMR"
+        },
+        {
+          "time": "08:00",
+          "service": "RMR + Body Comp FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "08:30",
+          "service": "RMR"
+        },
+        {
+          "time": "08:30",
+          "service": "RMR + Body Comp FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "09:00",
+          "service": "RMR"
+        },
+        {
+          "time": "09:00",
+          "service": "RMR + Body Comp FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "09:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "10:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "10:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "11:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "11:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "11:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "11:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "12:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "12:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "13:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp + Aerobic FIT with Lactate"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "13:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Aerobic FIT with Lactate"
+        },
+        {
+          "time": "14:00",
+          "service": "Body Comp + Aerobic FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "14:00",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Aerobic FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Body Comp + Lactate FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "14:30",
+          "service": "Muscle FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "15:00",
+          "service": "Lactate FIT"
+        },
+        {
+          "time": "15:30",
+          "service": "Body Comp FIT"
+        },
+        {
+          "time": "16:00",
+          "service": "Body Comp FIT"
         }
       ]
     }
