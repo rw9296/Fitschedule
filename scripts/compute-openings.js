@@ -53,6 +53,8 @@ const ALL = [...RXS, 'Brittney']; // everyone read-day.js must return
 const ONLY = { Brittney: { dow: 5, from: 435, to: 600 } }; // Fridays 7:15-10:00
 const SERVICES = [
   { name: 'Body Comp FIT', len: 60, parts: [[0, 60, 'dxa']], staff: ALL },
+  // Two people back to back on the DXA, one staff member for the whole 90 minutes.
+  { name: 'Body Comp FIT (2 people)', len: 90, parts: [[0, 90, 'dxa']], staff: ALL },
   { name: 'Aerobic FIT', len: 90, parts: [[0, 90, 'cart']], staff: XS },
   { name: 'Aerobic FIT with Lactate', len: 120, parts: [[0, 120, 'cart']], staff: XS },
   { name: 'Lactate FIT', len: 60, parts: [[0, 60, 'cart']], staff: XS },

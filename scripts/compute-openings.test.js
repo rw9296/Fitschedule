@@ -128,8 +128,9 @@ test('closed dates are skipped', () => {
 
 test('Brittney: Body Comp FIT only, Fridays 7:15-10:00 only', () => {
   const fri = run([day('Nov 20', { Brittney: free('06:00-17:00') })]);
-  assert.deepStrictEqual(fri.map((s) => `${s.time} ${s.service}`),
-    ['07:30 Body Comp FIT', '08:00 Body Comp FIT', '08:30 Body Comp FIT', '09:00 Body Comp FIT']);
+  assert.deepStrictEqual(fri.map((s) => `${s.time} ${s.service}`), [
+    '07:30 Body Comp FIT', '07:30 Body Comp FIT (2 people)', '08:00 Body Comp FIT', '08:00 Body Comp FIT (2 people)',
+    '08:30 Body Comp FIT', '08:30 Body Comp FIT (2 people)', '09:00 Body Comp FIT']);
   for (const d of ['Nov 16', 'Nov 17', 'Nov 18', 'Nov 19']) {
     assert.strictEqual(run([day(d, { Brittney: free('06:00-17:00') })]).length, 0);
   }
@@ -152,6 +153,23 @@ test('Brittney: Full Slate hours, bookings and the DXA limit still apply', () =>
 test('Brittney never counts for split combinations', () => {
   const s = run([day('Nov 20', { Brittney: free('06:00-10:00'), Xavier: { hours: '08:00-17:00', busy: ['08:00-08:30 (personal)'] } })]);
   assert.ok(!has(s, '2026-11-20', '08:00', 'Body Comp + Aerobic FIT'));
+});
+
+test('Body Comp FIT (2 people): 90 minutes, one DXA slot, any of the four staff', () => {
+  const s = run([day('Nov 16', { Rachel: free('08:00-10:00') })]);
+  assert.deepStrictEqual(times(s, 'Body Comp FIT (2 people)'), ['08:00', '08:30']);
+  const busy = run([day('Nov 16', { Rachel: { hours: '08:00-12:00', busy: ['09:00-09:30 (personal)'] } })]);
+  assert.deepStrictEqual(times(busy, 'Body Comp FIT (2 people)'), ['09:30', '10:00', '10:30']);
+  const fri = run([day('Nov 20', { Brittney: free('06:00-17:00') })]);
+  assert.deepStrictEqual(times(fri, 'Body Comp FIT (2 people)'), ['07:30', '08:00', '08:30']);
+});
+
+test('Body Comp FIT (2 people) counts once toward the two-DXA limit', () => {
+  const two = (h) => ({ hours: h, busy: [] });
+  const s = run([day('Nov 16', { Rachel: two('08:00-09:30'), Xavier: { hours: '08:00-09:30', busy: ['08:00-09:30 Longhorn Body Comp FIT'] } })]);
+  assert.ok(has(s, '2026-11-16', '08:00', 'Body Comp FIT (2 people)'), 'one other DXA running: a second is fine');
+  const s2 = run([day('Nov 16', { Rachel: two('08:00-09:30'), Xavier: { hours: '08:00-09:30', busy: ['08:00-09:30 Longhorn Body Comp FIT'] }, Sammy: { hours: '08:00-09:30', busy: ['08:30-09:30 Longhorn Body Comp FIT'] } })]);
+  assert.ok(!has(s2, '2026-11-16', '08:00', 'Body Comp FIT (2 people)'), 'two already overlap at 8:30');
 });
 
 test('the window is 42 days', () => {
